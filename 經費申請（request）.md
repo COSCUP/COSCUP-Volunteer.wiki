@@ -2,8 +2,8 @@
 在通過的預算項目中申請費用。
 | 子項目 |
 | ------ |
-| [預算列表](_edit#預算列表) |
-| [我的申請單](_edit#我的申請單) |
+| [預算列表](#預算列表) |
+| [我的申請單](#我的申請單) |
 
 ```
 https://volunteer.coscup.org/team/{year}/{team_name}/expense/lists
