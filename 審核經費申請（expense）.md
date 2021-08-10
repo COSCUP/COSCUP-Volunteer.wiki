@@ -14,3 +14,5 @@ https://volunteer.coscup.org/expense/{year}
 | 欄位名稱| 說明 |
 | ------ | ---- |
 | 是否收到單據 | 紀錄收到單據的狀況 |
+
+<img src="https://s3.toomore.net/coscup/volunteer/wiki_expense_1.png" width="800">
