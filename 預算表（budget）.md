@@ -8,7 +8,9 @@
 https://volunteer.coscup.org/budget/{year}
 ```
 
-於右上方點擊「建立已核准的預算項目」
+於右上方點擊「`建立已核准的預算項目`」
+
+<img src="https://s3.toomore.net/coscup/volunteer/wiki_budget_1.png" width="800px">
 
 | 欄位名稱 | 說明 |
 | ------- | ----- |
