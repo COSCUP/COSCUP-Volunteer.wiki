@@ -16,3 +16,8 @@ https://volunteer.coscup.org/expense/{year}
 | 是否收到單據 | 紀錄收到單據的狀況 |
 
 <img src="https://s3.toomore.net/coscup/volunteer/wiki_expense_1.png" width="800">
+
+## 下載申請經費 CSV 檔案
+右上方「　`下載資料（CSV）`」可將申請單轉成 CSV 檔案下載，檔案內容會以申請單中的單據展開成每一列資料。
+
+<img src="https://s3.toomore.net/coscup/volunteer/wiki_expense_2.png" width="1200">
