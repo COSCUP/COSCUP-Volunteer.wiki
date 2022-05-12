@@ -1,0 +1,2 @@
+"匯入行為(add/update)","編號（預算表編號）","組別（依組別代碼）","申請人(str)","項目名稱(str)","核定金額(int)","核定貨幣(ISO4217)","預定支出日期(YYYY-MM-DD)","項目說明(text)","估算方式(str)"
+"action","bid","tid","uid","name","total","currency","paydate","desc","estimate"
