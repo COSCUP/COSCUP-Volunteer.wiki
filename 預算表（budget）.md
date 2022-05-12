@@ -33,10 +33,10 @@ https://volunteer.coscup.org/budget/{year}
 | ------ | ---- | ---- | ----- | ------- | ------ | ------- | --------- | ------- | ------ |
 | action | bid | tid | uid | name | total | currency | paydate | desc | estimate |
 
-檔案的前兩欄位為系統讀取區域，請從第３列開始放入資料。
+檔案的前兩列為系統讀取區域，請從第３列開始放入資料。
 
 <details><summary>複製 CSV 範本格式</summary>
-<p>複製到空白的純文字檔案，副檔名存成 .csv 結尾，檔案的前兩欄位為系統讀取區域，請從第３列開始放入資料。
+<p>複製到空白的純文字檔案，副檔名存成 .csv 結尾，檔案的前兩列為系統讀取區域，請從第３列開始放入資料。
 
     "匯入行為(add/update)","編號（預算表編號）","組別（依組別代碼）","申請人(str)","項目名稱(str)","核定金額(int)","核定貨幣(ISO4217)","預定支出日期(YYYY-MM-DD)","項目說明(text)","估算方式(str)"
     "action","bid","tid","uid","name","total","currency","paydate","desc","estimate"
@@ -45,7 +45,7 @@ https://volunteer.coscup.org/budget/{year}
 </details>
 
 <details><summary>下載 CSV 範本格式</summary>
-<p>下載檔案如在 Windows 用 Excel 開啟時，記得字碼編碼使用 UTF-8 開啟匯入，建議直接上傳到 Google Sheets 中使用。檔案的前兩欄位為系統讀取區域，請從第３列開始放入資料。
+<p>下載檔案如在 Windows 用 Excel 開啟時，記得字碼編碼使用 UTF-8 開啟匯入，建議直接上傳到 Google Sheets 中使用。檔案的前兩列為系統讀取區域，請從第３列開始放入資料。
 
 [下載 CSV 檔案](./docs/batch_budget.csv)
 
