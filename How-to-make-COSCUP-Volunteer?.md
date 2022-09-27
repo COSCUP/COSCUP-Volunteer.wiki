@@ -1,3 +1,1 @@
-SVG: https://s3.toomore.net/coscup/volunteer/wiki_coscup_volunteer_infra.svg
-
-![Sitemap](https://s3.toomore.net/coscup/volunteer/wiki_coscup_volunteer_infra.svg)
+<a href="./images/wiki_coscup_volunteer_infra.svg"><img src="./images/wiki_coscup_volunteer_infra.svg"></a>
